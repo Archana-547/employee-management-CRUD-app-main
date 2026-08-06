@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management CRUD App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="col-1">
+            <form autocomplete="off">
+                <div>
+                    <label>Full Name</label>
+                    <input type="text" name="fullName" id="fullName">
+                </div>
+                <div>
+                    <label>Emp Code</label>
+                    <input type="text" name="empCode" id="empCode">
+                </div>
+                <div>
+                    <label>Country</label>
+                    <input type="text" name="country" id="country">
+                </div>
+                <div>
+                    <label>Salary</label>
+                    <input type="text" name="salary" id="salary">
+                </div>
+                <div class="action-button">
+                    <input type="submit" value="Submit">
+                </div>
+            </form>
+        </div>
+
+        <div class="col-2">
+            <table class="list" id="employeeList">
+                <thead>
+                    <tr>
+                        <th>Full Name</th>
+                        <th>Emp Code</th>
+                        <th>Country</th>
+                        <th>Salary</th>
+                        <th>Edit/Delete</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
